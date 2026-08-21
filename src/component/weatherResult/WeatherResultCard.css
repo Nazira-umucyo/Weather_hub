@@ -1,0 +1,88 @@
+.weather-result-card {
+  background: #ffffff;
+  border: 1px solid #e5e9f0;
+  border-radius: 16px;
+  padding: 28px 32px;
+  width: 100%;
+  color: #1a2b48;
+  font-family: Arial, sans-serif;
+  box-sizing: border-box;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.city-name {
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.country-name {
+  font-size: 13px;
+  color: #8a93a6;
+  margin: 2px 0 0 0;
+}
+
+.condition-icon {
+  font-size: 36px;
+}
+
+.time-label {
+  font-size: 12px;
+  color: #8a93a6;
+  margin: 6px 0 20px 0;
+}
+
+.temp-block {
+  text-align: center;
+  margin-bottom: 24px;
+  padding: 20px 0;
+  background: #f4f7fd;
+  border-radius: 12px;
+}
+
+.temperature {
+  font-size: 52px;
+  font-weight: 700;
+  margin: 0;
+  color: #2d6cdf;
+}
+
+.condition-text {
+  font-size: 14px;
+  color: #5a6478;
+  margin: 4px 0 0 0;
+}
+
+.stat-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 12px 14px;
+  background: #f9fafc;
+  border-radius: 10px;
+}
+
+.stat-label {
+  font-size: 11px;
+  color: #8a93a6;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.stat-value {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1a2b48;
+}
